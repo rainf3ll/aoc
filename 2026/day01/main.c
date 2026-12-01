@@ -303,6 +303,7 @@ efi_main(EFI_HANDLE ImageHandle, EFI_SYSTEM_TABLE *SystemTable) {
 
   Print(L"Solving gold\n");
   Gold(Data, DataSize);
+  uefi_call_wrapper(BS->FreePool, 1, Data);
 
 PACK_IT_UP_DUDE:
   Get_Input();
