@@ -3,10 +3,10 @@
 # and adapted with information from 
 # https://wiki.osdev.org/GNU-EFI
 
-ARCH            = x86_64
+ARCH            = x86_64 # change accordingly
 GNUEFIDIR       = ./deps/gnu-efi
 OBJS            = main.o
-TARGET          = BOOTX64.efi
+TARGET          = BOOTX64.efi # change accordingly
 SO_TARGET = $(TARGET:.efi=.so)
 
 EFIINC          = /usr/include/efi

@@ -14,7 +14,7 @@ Put your input files on your USB, then edit `main.c`, like so:
 #define INPUT_FILE_PATH L"PATH\\TO\\YOUR\\FILE"
 ```
 
-Then run `make`. If you are not on `x86-64`, you may need to rename your resulting `*.efi` file. See https://uefi.org/specs/UEFI/2.10/03_Boot_Manager.html#removable-media-boot-behavior for a reference for your architecture.
+Then run `make`. If you are not on `x86-64`, you may need to edit the Makefile and set your architecture as well as rename your resulting `*.efi` file. See https://uefi.org/specs/UEFI/2.10/03_Boot_Manager.html#removable-media-boot-behavior for a reference for your architecture.
 
 After this, assuming the file is named correctly, and the USB is formatted like it should be, you can move the file to `EFI/BOOT/efi-file-here` on your USB. `EFI/BOOT/` is mandatory, without these folders at the root of your USB, this won't run.
 
