@@ -3,6 +3,7 @@ You will need:
 - a FAT16/FAT32 formatted USB 
 - UEFI on your PC or QEMU
 - GNU-EFI, see https://wiki.osdev.org/GNU-EFI
+- Your distribution's efi libraries
 - If running QEMU, a copy of `OVMF_VARS.fd`
 
 Put GNU-EFI (and `OVMF_VARS.fd` if you want to run QEMU) in the `deps/` folder.
