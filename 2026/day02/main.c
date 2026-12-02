@@ -128,5 +128,7 @@ int main(int argc, char **argv) {
   printf("Silver: %lu\n", silver(&buf, buf_size));
   printf("Gold:   %lu\n", gold(&buf, buf_size));
 
+  free(buf);
+
   return 0;
 }
