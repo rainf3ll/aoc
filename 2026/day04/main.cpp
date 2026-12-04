@@ -94,7 +94,6 @@ uint64_t gold(const std::vector<std::string> &in) {
   }
 
   size_t len = one_barcode.length();
-  size_t letters = 0;
   std::vector<size_t> positions_of_letters;
   positions_of_letters.reserve(len);
 
@@ -102,7 +101,6 @@ uint64_t gold(const std::vector<std::string> &in) {
     if (one_barcode[i] == '?') {
       continue;
     }
-    letters++;
     positions_of_letters.push_back(i);
   }
 
